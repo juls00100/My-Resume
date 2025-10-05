@@ -1,0 +1,208 @@
+/* --- Global Styles --- */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+:root {
+    --primary-color: #0077b6; /* Professional Blue */
+    --text-color: #333;
+    --light-gray: #f4f4f4;
+    --border-color: #ddd;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px 0;
+    background-color: var(--light-gray);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+}
+
+/* --- Container --- */
+.resume-container {
+    width: 100%;
+    max-width: 850px; /* Standard A4/Letter width approximation */
+    background: #fff;
+    padding: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* --- Header Section --- */
+.header {
+    /* Updated layout for image inclusion */
+    display: flex;
+    flex-direction: column; /* Default stack on top */
+    align-items: center; /* Center everything */
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+/* New style for the profile picture */
+.profile-picture {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Makes the image circular */
+    object-fit: cover; /* Ensures image covers the area without distortion */
+    border: 4px solid var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    font-size: 2.5em;
+    margin: 0;
+    color: var(--primary-color);
+    font-weight: 700;
+    text-align: center; /* Ensure text remains centered relative to itself */
+}
+
+.header h2 {
+    font-size: 1.2em;
+    font-weight: 400;
+    color: #555;
+    margin: 5px 0 15px 0;
+    text-align: center;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.contact-info a {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.contact-info a:hover {
+    color: var(--primary-color);
+}
+
+.contact-info i {
+    margin-right: 5px;
+    color: var(--primary-color);
+}
+
+
+/* --- Content Sections --- */
+.section {
+    margin-bottom: 30px;
+}
+
+.section h3 {
+    font-size: 1.4em;
+    color: #222;
+    border-bottom: 2px solid var(--light-gray);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.section h3 i {
+    color: var(--primary-color);
+    margin-right: 8px;
+}
+
+/* --- Experience & Education Blocks --- */
+.item-block {
+    margin-bottom: 20px;
+    padding-left: 10px;
+    border-left: 3px solid var(--light-gray);
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 5px;
+}
+
+.item-header h4 {
+    margin: 0;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.duration {
+    font-style: italic;
+    font-size: 0.9em;
+    color: #777;
+    white-space: nowrap; /* Keep duration on one line */
+}
+
+.item-block ul {
+    list-style: disc;
+    padding-left: 25px;
+    margin-top: 5px;
+    margin-bottom: 0;
+    font-size: 0.95em;
+}
+
+.item-block ul li {
+    margin-bottom: 5px;
+}
+
+.institution, .details {
+    margin: 0;
+    font-size: 0.95em;
+    color: #555;
+}
+
+/* --- Skills Grid --- */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px 25px;
+}
+
+.skill-category strong {
+    color: var(--primary-color);
+    margin-right: 8px;
+}
+
+.skill-category span {
+    font-size: 0.95em;
+}
+
+
+/* --- Responsiveness (Mobile Adjustments) --- */
+@media (max-width: 600px) {
+    .resume-container {
+        padding: 20px;
+        box-shadow: none;
+    }
+
+    .header h1 {
+        font-size: 2em;
+    }
+
+    .header h2 {
+        font-size: 1em;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .item-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .duration {
+        margin-top: 3px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
